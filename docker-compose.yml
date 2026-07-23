@@ -1,0 +1,10 @@
+services:
+  speaksai:
+    build: .
+    ports:
+      - "80:80"
+    environment:
+      - API_BASE_URL=
+      - API_KEY=your-api-key-here
+      - API_BACKEND_URL=https://speaksai.dostcaraga.ph
+    restart: unless-stopped
